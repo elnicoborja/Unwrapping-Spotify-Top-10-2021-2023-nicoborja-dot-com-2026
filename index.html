@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Visualizacion Interactiva de Datos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="custom.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light navbar-light py-3">
+      <div class="container">
+        <a href="#" class="navbar-brand"><div><img src="img/CentroLogo.svg" class="w-25 p3" alt="">
+        </div>Especialidad en Visualizacion Interactiva de Datos</a>
+        <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navmenu"
+        >
+        <span class="navbar-toggler-icon">
+        </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a href="#Introduction" class="nav-link">Intro</a>
+          </li>
+          <li class="nav-item">
+            <li class="nav-item">
+              <a href="#Top10" class="nav-link">Top 10</a>
+            </li>
+            <li class="nav-item">
+            <a href="#Sound" class="nav-link">Sound</a>
+          </li>
+          <li class="nav-item">
+            <a href="#Networks" class="nav-link">Networks</a>
+          </li>
+          <li class="nav-item">
+            <a href="#Conclusion" class="nav-link">Conclusion</a>
+          </li>
+          <li class="nav-item">
+            <a href="#References" class="nav-link">References</a>
+          </li>
+        </ul>
+      </div>
+      </div>
+    </nav>
+  <!--Intro-->
+  <section id=#Introduction class="bg-main-bg-color text-dark p-5 text-start">
+    <div class="container">
+      <div class="d-sm-flex align-items-center justify-content-between">
+          <div class="col-md">
+            <h1 class="display-3">
+              Unwrapping Spotify’s Top 10 Artists from 2021 to 2023
+            </h1>
+            <p class="lead">
+              In a world where volumes of data determine the idea of success, 
+              what the do these stats even mean? and most importantly, should we care?
+            </p>
+          </div>
+          <div class="col-md">
+            <h3 class="Display-4">
+              The Spotify wrapped dilemma
+            </h3>
+            <div>
+              <p></p>
+            </div>
+            <p>
+              The Spotify Wrapped trend in 2023 stirred significant controversy. Both artists and consumers 
+              expressed dissatisfaction with the streaming data provided, questioning its true value and the potential for 
+              Spotify to offer more insightful information that could benefit both parties.
+            </p>
+            <p>  
+              With this in mind, I examined datasets featuring the most popular songs from 2021 to 2023. 
+              This analysis aimed to uncover qualitative aspects of these top songs and 
+              investigate any commonalities that might explain their success.
+            </p>
+          </div>
+          </div>
+        <div>
+        </div>
+      </div>
+    </div>
+  </section>  
+  
+  <!--Top 10-->
+  <section id="#Top10" class="p-5">
+    <div class="container bg-light">
+      <div class="row text-center">
+      <div class="col-md-4">
+        <div id="Carousel-1" class="carousel carousel-dark slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active c-item w-30">
+              <img src="img/oliviarodrigo2021.svg" class="img-fluid" class="d-block w-100" c-img alt="1 2021">
+            </div>
+            <div class="carousel-item c-item w-30">
+              <img src="img/mileycyrus2023.svg" class="img-fluid" class="d-block w-100" c-img alt="1 2023">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#Carousel-1" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#Carousel-1" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+        <div class="col-md-4">
+          <img src="img/dojacat2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md-4">
+          <img src="img/badbunny2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md-4">
+          <img src="img/theweeknd2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md-4">
+          <img src="img/lilnasx2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md-4">
+          <img src="img/thekidlaroi2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md-4">
+          <img src="img/maneskin2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md p-5 text-start">
+          <h2 class="Display-5">
+            Mapping the Trends: Analyzing the 2021 Top 10 Through Visualization
+        </h2>
+        <p>
+          To analyze the Top 10 songs of 2021, I examined the correlation between the songs' rankings, their popularity, weeks on the chart, and peak positions. 
+          This analysis enabled me to construct a network that highlights the most popular artists of 2021.
+        </p>
+        <p>  
+          The visualization reveals a diverse representation of genres, including American pop, K-pop, European alternative pop, and Latin pop, 
+          showcasing the variety that dominated the charts in 2021.
+        </p>
+       </div>
+        <div class="col-md-4">
+          <img src="img/bts2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md-4">
+          <img src="img/arianagrande2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md-4">
+          <img src="img/dualipa2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-lg-4 py-5 text-center align-middle">
+          <h1 class="Display-3">
+            Women represent 40% of top 10 artists and 66% of artists ranked in the Top 3 Positions in Spotify
+          </h1>
+          <h6 class="Display-7 p-5">
+            From 2021 to 2023
+          </h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- What does it sound like -->
+<section id="#Sound" class="p-5">
+  <div class="container bg-light">
+    <div class="row text-center">
+        <div class="row">
+          <div class="col-md">
+            <h2 class="display-3 text-start">
+              Decoding the Sound of the Top 10 Hits
+            </h2>
+          </div>
+          <div class="col-md text-start p-3">
+            <p>
+              Music listening has evolved alongside human progress and technological advancements.
+            </p>
+            <p>  
+              For 2023, we can analyze the sonic characteristics of songs to understand the most popular combinations of tonality and tempo within top-ranked tracks.
+            </p>
+          <p>
+            Let’s explore how these elements appear in the rankings and uncover what makes a pop song most likely to chart.
+          </p>
+          </div>
+          
+<!-- Song Key Correlation -->
+
+<div>
+  <h3 class="Display-3 p-5">
+    Correlation of Most Streamed Songs’ Tonality and Tempo
+  </h3>
+  <h6 class="Display-7">
+    2023
+  </h6>
+</div>
+          <div>
+            <div class="flourish-embed flourish-scatter" data-src="visualisation/17811229"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+          </div>
+          <div class="col-md p-5 text-start">
+            <h2 class="Display-5">
+              The most popular combination for charted songs is G# at 120 bpm
+          </h2>
+          <p>
+            This is very interesting as we will see later on in the emotional intent of this specific key is associated with Death, Eternity, Judgement.
+          </p>
+          <p>  
+            There are a couple of runners-up with the G Tonality in 130 and 120 bpm as well as the C# Tonality 
+            at 102 bpm, showcasing the more modern Latin and techno incursions in music trends. 
+            This variety in tonalities and tempos highlights the evolving landscape of contemporary music, 
+            where diverse influences and styles converge to create chart-topping hits. These findings emphasize the eclectic nature of popular music today, 
+            reflecting a blend of traditional pop elements with innovative sounds from various genres. 
+          </p>
+          </div>
+          <div>
+
+            <h3 class="Display-3">
+              Top 2023 Artists and Charted Song Bpm
+            </h3>
+
+          </div>
+          <div>
+            <div class="flourish-embed flourish-sankey" 
+            data-src="visualisation/17811371">
+            <script src="https://public.flourish.studio/resources/embed.js">
+            </script></div>
+            <div class="col-md p-5 text-start">
+              <h2 class="Display-5">
+                In the top 10 we can see a representation of almost all the possible range of song tempos. 
+                However, the largest jump in tempo is between 122 and 144 bpm, characteristic of more club 
+                focused and undergorund electronic and alternative music.
+            </h2>
+          </div>
+          
+          <div>
+            <h3 class="Display-3">
+              Top 2023 Artists and Charted Song Keys
+            </h3>
+          </div>
+          <div>
+            <div class="flourish-embed flourish-sankey" data-src="visualisation/17811559">
+              <script src="https://public.flourish.studio/resources/embed.js">
+              </script></div>
+          </div>
+          <div class="col-md p-5 text-center">
+            <h2 class="Display-5 p-5">
+              The most popular song keys in the top 10 are D and F#
+          </h2>
+          <table class="table">
+            <thead>
+              <tr>
+                <th scope="col">Musical Key</th>
+                <th scope="col">Emotional Characteristic</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">C Major</th>
+                <td>Innocently Happy</td>
+              </tr>
+              <tr class="table-secondary">
+                <th scope="row">C# Major</th>
+                <td class="table-secondary">Grief, Depressive
+                </td>
+              </tr>
+              <tr class="table-success">
+                <th scope="row">D Major</th>
+                <td class="table-success">Triumphant, Victorious War-Cries
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">D# Major</th>
+                <td>Cruel, Hard, Yet Full of Devotion
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">F Major</th>
+                <td>Furious, Quick-Tempered, Passing Regret
+                </td>
+              </tr>
+              <tr class="table-success">
+                <th scope="row">F# Major</th>
+                <td class="table-success">Conquering Difficulties, Sighs of Relief
+                </td>
+              </tr>
+              <tr class="table-secondary">
+                <th scope="row">G Major</th>
+                <td class="table-secondary">Serious, Magnificent, Fantasy
+                </td>
+              </tr>
+              <tr class="table-warning">
+                <th scope="row">G# Major</th>
+                <td class="table-warning">Death, Eternity, Judgement
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">A Major</th>
+                <td>Joyful, Pastoral, Declaration of Love
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">A# Major</th>
+                <td>Joyful, Quaint, Cheerful
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">B Major</th>
+                <td>Harsh, Strong, Wild, Rage
+                </td>
+              </tr>
+              </tr>
+            </tbody>
+          </table>
+          <p class="lead text-start">
+            Here we can see the two most popular song keys are conveying a triumphant, victorious war-cry and the sense of conquering difficulties and sighs of relief.
+          </p>
+          <p class="lead text-start">  
+            Could we then interpret that the songs that are more popular are responding to a 
+            more global emotional state and thus contributing to their popularity? If analyzed further there's a possibility of finding a 
+            correlation between the emotional intentions of ranked songs and the general state of the audience. 
+          </p>
+          </div>
+       </div>
+    </div>
+    </section>        
+
+<!-- Networks -->
+
+<section id="#Networks" class="p-5">
+  <div class="container">
+    <div class="d-sm-flex align-items-center justify-content-between">
+      <div class="row">
+        <div class="col-md">
+          <h2 class="display-4">
+            Now that we've explored the sound of pop music, let's look at who's actually at the top — and why.
+          </h2>
+        </div>
+        <div class="col-md">
+          <h3 class="Display-4 p-5">
+            The Artist Network: Who You Know Matters as Much as What You Make
+          </h3>
+          <div>
+            <p class="lead">
+              Think of the music industry as a city. Some artists live in the center — surrounded by other well-connected people, easy to find, constantly referenced. Others live on the outskirts — talented, but harder to reach, with fewer roads leading to them.
+            </p>
+          </div>
+          <p>
+            On Spotify, this geography is real. The platform's recommendation algorithm doesn't just respond to your music — it responds to your position in a network of relationships. Who you've collaborated with, who covers you, who gets played in the same playlists. The closer you are to the center of that network, the more likely Spotify is to recommend you to new listeners.
+          </p>
+          <p>  
+            The graph below shows the artist network for Olivia Rodrigo, with a filter of 0.029 Closeness Centrality. Ranking only 20 other artists with this degree of relationship. 
+            This may infer low probability of being recommended by the Spotify Algorithm if not in the immediate circle of any specific artist.
+          </p>
+        </div>
+        <div>
+          <img src="img/ORNetwork-ForceAtlas2-2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="col-md">
+          <h3 class="Display-4 p-5">
+            Olivia Rodrigo's Network: What Being at the Center Actually Means
+          </h3>
+          <div>
+        <div class="container">
+          <div class="d-sm-flex align-items-center justify-content-between">
+            <div class="row">
+        <div class="col-md-6 py-3">
+          <div>
+            <p>
+              The network map shows Olivia Rodrigo at the core, surrounded by the artists most closely associated with her on the platform. Think of each dot as an artist, and each line connecting them as a relationship — a collaboration, a shared playlist, a stylistic affinity that Spotify's system has recognized and recorded.
+            </p>
+            <p>
+            A few things stand out immediately.
+            </p>
+            <p>
+              She's directly connected to about 7 artists in her immediate circle — and 3 of those are also in the overall Top 10. That's not a coincidence. Being close to other top-charting artists amplifies visibility in both directions. Their audiences become potential your audience. The algorithm reads proximity as relevance.
+            </p>
+          </div>
+          </div>
+          <div class="col-md-6 py-3">
+            <div>
+              <p>
+                The network is relatively fluid. There aren't rigid walls between artist communities — the connections flow across genres and styles. For artists and their teams, this is actually good news: the boundaries between audiences are more porous than the industry sometimes assumes. A well-placed collaboration can open doors into entirely new listener bases.
+              </p>
+              <p>
+                If you're not in the immediate circle, the algorithm is less likely to find you. Artists on the edges of the network — connected by only one or two relationships — have significantly lower algorithmic visibility, regardless of how good their music is. This is the part that matters most for any artist or manager reading this: your network position is a strategic asset, not just a social one.
+              </p>
+            </div>
+        </div>
+      </div>
+    </div>
+       <div>
+          <img src="img/ORNetwork-DualCircle-2021.svg" class="img-fluid" alt="">
+        </div>
+        <div class="container">
+          <div class="d-sm-flex align-items-center justify-content-between">
+            <div class="row">
+              <div class="col-md py-5">
+                <h3 class="Display-4">
+                  The Label Network: Three Companies Own the Top 10
+                </h3>
+                <div>
+                  <p class="lead">
+                    Behind every artist is a label. And behind most labels is one of three companies.
+                  </p>
+                </div>
+                <p>
+                  Universal Music Group, Sony Music Entertainment, and Warner Music Group — the Big Three — dominate the top of the charts through a web of subsidiary labels, each positioned to serve a different market segment.
+                </p>
+                <p>
+                  For independent artists, this is both sobering and clarifying. The odds of reaching the top without major label infrastructure are very low — unless you build a community so large and loyal that the platform has no choice but to respond to it.
+                </p>
+              </div>
+              <div class="col-md py-5">
+               <div>
+                  <p class="lead">
+                    The network diagram makes this visible in a way a list never could. You can see how Republic Records (Universal) clusters around artists like The Weeknd and Ariana Grande. How RCA (Sony) houses more independent-leaning acts like Måneskin and Doja Cat. How the conglomerates connect upward to each other through shared distribution infrastructure and cross-label deals.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <img src="img/RecordLabelNetwork-Circular-2021.svg" class="img-fluid" alt="">
+              </div>
+              <div class="col-md p-5 text-center">
+                <h2 class="Display-5">
+                  The Top 10 Heirarchical Network
+              </h2>
+            </div>
+              <div>
+                <img src="img/RecordLabelNetwork-Isometric-2021.svg" class="img-fluid" alt="">
+              </div>
+            </section>
+
+<!-- Conclusion -->
+
+<section id="#Conclusion" class="p-5">
+            <div class="container">
+              <div class="d-sm-flex align-items-center justify-content-between">
+                <div class="row">
+                  <div class="col-md p-5 text-start">
+                    <h1 class="Display-4">
+                      What This Means for Artists, Managers, and Marketers
+                  </h1>
+                </div>
+            <div">
+              <div class="p-5">
+                <p>
+                  The network analysis points to three practical conclusions:
+              </div>
+              </div>
+              <div>
+                <div>
+                </P>
+                <p>
+                  1. Collaboration is infrastructure. 
+                </p>
+                <p>
+                The fastest path to algorithmic visibility isn't a bigger marketing budget — it's proximity to artists who already have it. Strategic collaborations, features, and playlist placements with well-connected artists do more for discoverability than almost any other lever available.
+                </p>
+                  <p>
+                    2. Your label's network is part of your network.
+                  </P>
+                  <p>
+                    Signing with a label isn't just about advances and distribution. It's about inheriting a position in a network of relationships — with other artists, with playlist curators, with the platform itself. Understanding where a label sits in the broader ecosystem is as important as understanding the deal terms.
+                  </p>
+                </div>
+              <div>
+                  <p>
+                    3. Independence is possible
+                  </P>
+                  <p>
+                    but it requires building a community, not just an audience. Bad Bunny's position in the Top 10 as an independent artist isn't the result of a hit song. It's the result of years of building a movement that operates outside the traditional industry structure. Streams follow culture. Culture follows community.
+                  </p>
+                </div>
+            </div>
+  </section>
+  <div class="container">
+  <div class="d-sm-flex align-items-center justify-content-between">
+    <div class="row">
+  <div class="col-md">
+    <h1 class="display-3">
+      Conclusion: The fastest way to the top is by collaborating
+    </h1>
+    <p class="lead py-3">
+      The data tells a consistent story across all three years of this analysis.
+The artists at the top aren't just talented. They're well-connected — to other artists, to labels with deep platform relationships, to communities of listeners who identify with them beyond the music itself.
+The sonic formula matters: emotionally resonant keys, tempos that work across contexts, production that travels well across markets and playlists. But the network structure underneath is what makes sustained chart presence possible.
+For anyone working in music — as an artist, a manager, a marketer, or a label — the most important strategic question isn't "how do we make a better song?" It's "how do we build a better position?"
+The answer, consistently, is the same: find the right collaborators, build the right community, and let the algorithm follow.
+</p>
+  </div>
+</div>
+</div>
+<div class="p-5">
+  <img src="img/VID-Spacer-Nico-2024.svg" class="img-fluid" alt="">
+</div>
+</div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+  </body>
+</html>
